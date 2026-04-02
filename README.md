@@ -3,6 +3,8 @@
 Quin is a domain-specific programming language and virtual machine architecture designed exclusively for high-performance, CPU-side SIMD mathematical transformations synchronously coupled with an OpenGL 4.5 rendering pipeline. 
 
 Designed by **inbora studio (Dr Chamyoung)**, Quin strips away the overhead of general-purpose language bindings and exposes the raw computational throughput of Advanced Vector Extensions 2 (AVX2) directly to user-defined scripts.
+<img width="1455" height="894" alt="image" src="https://github.com/user-attachments/assets/cbe001f3-35f9-4f43-8125-bc413ced4c2f" />
+
 
 ## Mathematical Architecture
 
