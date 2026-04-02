@@ -1,0 +1,10 @@
+^F:\QUIN PROGRAMMING LANGUAGE V2\BUILD\CMAKEFILES\23C9DF5E6D3432743556CC67DCD3F974\GENERATE.STAMP.RULE
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" "-SF:/Quin Programming Language v2" "-BF:/Quin Programming Language v2/build" --check-stamp-list CMakeFiles/generate.stamp.list --vs-solution-file "F:/Quin Programming Language v2/build/quin_renderer.slnx"
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

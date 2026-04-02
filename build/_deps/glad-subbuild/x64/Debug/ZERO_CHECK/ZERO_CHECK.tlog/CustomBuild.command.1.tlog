@@ -1,0 +1,10 @@
+^F:\QUIN PROGRAMMING LANGUAGE V2\BUILD\_DEPS\GLAD-SUBBUILD\CMAKEFILES\E79475EEF9DFC914842A0BC5003A1526\GENERATE.STAMP.RULE
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" "-SF:/Quin Programming Language v2/build/_deps/glad-subbuild" "-BF:/Quin Programming Language v2/build/_deps/glad-subbuild" --check-stamp-list CMakeFiles/generate.stamp.list --vs-solution-file "F:/Quin Programming Language v2/build/_deps/glad-subbuild/glad-populate.slnx"
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

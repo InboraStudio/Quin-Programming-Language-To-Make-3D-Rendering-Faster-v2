@@ -1,0 +1,1 @@
+--out-path "F:/Quin Programming Language v2/build/gladsources/glad_gl_core_45" --api gl:core=4.5 --reproducible c 

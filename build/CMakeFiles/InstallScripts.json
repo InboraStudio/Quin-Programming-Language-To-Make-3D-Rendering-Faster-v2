@@ -1,0 +1,10 @@
+{
+	"InstallScripts" : 
+	[
+		"F:/Quin Programming Language v2/build/cmake_install.cmake",
+		"F:/Quin Programming Language v2/build/_deps/glfw-build/cmake_install.cmake",
+		"F:/Quin Programming Language v2/build/_deps/glfw-build/src/cmake_install.cmake",
+		"F:/Quin Programming Language v2/build/_deps/glad-build/cmake_install.cmake"
+	],
+	"Parallel" : false
+}

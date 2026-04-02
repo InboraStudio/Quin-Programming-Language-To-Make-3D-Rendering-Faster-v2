@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="18.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <CustomBuild Include="F:\Quin Programming Language v2\build\_deps\glad-subbuild\CMakeFiles\e79475eef9dfc914842a0bc5003a1526\generate.stamp.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="CMake Rules">
+      <UniqueIdentifier>{C7477E2B-8868-31E4-8FC3-7CFFFB03F0A3}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

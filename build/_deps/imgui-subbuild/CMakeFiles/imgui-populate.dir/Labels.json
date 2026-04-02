@@ -1,0 +1,46 @@
+{
+	"sources" : 
+	[
+		{
+			"file" : "F:/Quin Programming Language v2/build/_deps/imgui-subbuild/CMakeFiles/imgui-populate"
+		},
+		{
+			"file" : "F:/Quin Programming Language v2/build/_deps/imgui-subbuild/CMakeFiles/5bee98b48231830d43fde48fd8676462/imgui-populate.rule"
+		},
+		{
+			"file" : "F:/Quin Programming Language v2/build/_deps/imgui-subbuild/CMakeFiles/79bc1e84500f31195fe6ba0ed436512e/imgui-populate-complete.rule"
+		},
+		{
+			"file" : "F:/Quin Programming Language v2/build/_deps/imgui-subbuild/CMakeFiles/1f269fc50a6dd433afc18e3d43416fd5/imgui-populate-build.rule"
+		},
+		{
+			"file" : "F:/Quin Programming Language v2/build/_deps/imgui-subbuild/CMakeFiles/1f269fc50a6dd433afc18e3d43416fd5/imgui-populate-configure.rule"
+		},
+		{
+			"file" : "F:/Quin Programming Language v2/build/_deps/imgui-subbuild/CMakeFiles/1f269fc50a6dd433afc18e3d43416fd5/imgui-populate-download.rule"
+		},
+		{
+			"file" : "F:/Quin Programming Language v2/build/_deps/imgui-subbuild/CMakeFiles/1f269fc50a6dd433afc18e3d43416fd5/imgui-populate-install.rule"
+		},
+		{
+			"file" : "F:/Quin Programming Language v2/build/_deps/imgui-subbuild/CMakeFiles/1f269fc50a6dd433afc18e3d43416fd5/imgui-populate-mkdir.rule"
+		},
+		{
+			"file" : "F:/Quin Programming Language v2/build/_deps/imgui-subbuild/CMakeFiles/1f269fc50a6dd433afc18e3d43416fd5/imgui-populate-patch.rule"
+		},
+		{
+			"file" : "F:/Quin Programming Language v2/build/_deps/imgui-subbuild/CMakeFiles/1f269fc50a6dd433afc18e3d43416fd5/imgui-populate-test.rule"
+		},
+		{
+			"file" : "F:/Quin Programming Language v2/build/_deps/imgui-subbuild/CMakeFiles/1f269fc50a6dd433afc18e3d43416fd5/imgui-populate-update.rule"
+		}
+	],
+	"target" : 
+	{
+		"labels" : 
+		[
+			"imgui-populate"
+		],
+		"name" : "imgui-populate"
+	}
+}

@@ -1,0 +1,150 @@
+^F:\QUIN PROGRAMMING LANGUAGE V2\BUILD\_DEPS\IMGUI-SUBBUILD\CMAKEFILES\1F269FC50A6DD433AFC18E3D43416FD5\IMGUI-POPULATE-MKDIR.RULE
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -Dcfgdir=/Debug -P "F:/Quin Programming Language v2/build/_deps/imgui-subbuild/imgui-populate-prefix/tmp/imgui-populate-mkdirs.cmake"
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E touch "F:/Quin Programming Language v2/build/_deps/imgui-subbuild/imgui-populate-prefix/src/imgui-populate-stamp/Debug/imgui-populate-mkdir"
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^F:\QUIN PROGRAMMING LANGUAGE V2\BUILD\_DEPS\IMGUI-SUBBUILD\CMAKEFILES\1F269FC50A6DD433AFC18E3D43416FD5\IMGUI-POPULATE-DOWNLOAD.RULE
+setlocal
+cd "F:\Quin Programming Language v2\build\_deps"
+if %errorlevel% neq 0 goto :cmEnd
+F:
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -DCMAKE_MESSAGE_LOG_LEVEL=VERBOSE -P "F:/Quin Programming Language v2/build/_deps/imgui-subbuild/imgui-populate-prefix/tmp/imgui-populate-gitclone.cmake"
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E touch "F:/Quin Programming Language v2/build/_deps/imgui-subbuild/imgui-populate-prefix/src/imgui-populate-stamp/Debug/imgui-populate-download"
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^F:\QUIN PROGRAMMING LANGUAGE V2\BUILD\_DEPS\IMGUI-SUBBUILD\CMAKEFILES\1F269FC50A6DD433AFC18E3D43416FD5\IMGUI-POPULATE-UPDATE.RULE
+setlocal
+cd "F:\Quin Programming Language v2\build\_deps\imgui-src"
+if %errorlevel% neq 0 goto :cmEnd
+F:
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -Dcan_fetch=YES -DCMAKE_MESSAGE_LOG_LEVEL=VERBOSE -P "F:/Quin Programming Language v2/build/_deps/imgui-subbuild/imgui-populate-prefix/tmp/imgui-populate-gitupdate.cmake"
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^F:\QUIN PROGRAMMING LANGUAGE V2\BUILD\_DEPS\IMGUI-SUBBUILD\CMAKEFILES\1F269FC50A6DD433AFC18E3D43416FD5\IMGUI-POPULATE-PATCH.RULE
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -E echo_append
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E touch "F:/Quin Programming Language v2/build/_deps/imgui-subbuild/imgui-populate-prefix/src/imgui-populate-stamp/Debug/imgui-populate-patch"
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^F:\QUIN PROGRAMMING LANGUAGE V2\BUILD\_DEPS\IMGUI-SUBBUILD\CMAKEFILES\1F269FC50A6DD433AFC18E3D43416FD5\IMGUI-POPULATE-CONFIGURE.RULE
+setlocal
+cd "F:\Quin Programming Language v2\build\_deps\imgui-build"
+if %errorlevel% neq 0 goto :cmEnd
+F:
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E echo_append
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E touch "F:/Quin Programming Language v2/build/_deps/imgui-subbuild/imgui-populate-prefix/src/imgui-populate-stamp/Debug/imgui-populate-configure"
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^F:\QUIN PROGRAMMING LANGUAGE V2\BUILD\_DEPS\IMGUI-SUBBUILD\CMAKEFILES\1F269FC50A6DD433AFC18E3D43416FD5\IMGUI-POPULATE-BUILD.RULE
+setlocal
+cd "F:\Quin Programming Language v2\build\_deps\imgui-build"
+if %errorlevel% neq 0 goto :cmEnd
+F:
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E echo_append
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E touch "F:/Quin Programming Language v2/build/_deps/imgui-subbuild/imgui-populate-prefix/src/imgui-populate-stamp/Debug/imgui-populate-build"
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^F:\QUIN PROGRAMMING LANGUAGE V2\BUILD\_DEPS\IMGUI-SUBBUILD\CMAKEFILES\1F269FC50A6DD433AFC18E3D43416FD5\IMGUI-POPULATE-INSTALL.RULE
+setlocal
+cd "F:\Quin Programming Language v2\build\_deps\imgui-build"
+if %errorlevel% neq 0 goto :cmEnd
+F:
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E echo_append
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E touch "F:/Quin Programming Language v2/build/_deps/imgui-subbuild/imgui-populate-prefix/src/imgui-populate-stamp/Debug/imgui-populate-install"
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^F:\QUIN PROGRAMMING LANGUAGE V2\BUILD\_DEPS\IMGUI-SUBBUILD\CMAKEFILES\1F269FC50A6DD433AFC18E3D43416FD5\IMGUI-POPULATE-TEST.RULE
+setlocal
+cd "F:\Quin Programming Language v2\build\_deps\imgui-build"
+if %errorlevel% neq 0 goto :cmEnd
+F:
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E echo_append
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E touch "F:/Quin Programming Language v2/build/_deps/imgui-subbuild/imgui-populate-prefix/src/imgui-populate-stamp/Debug/imgui-populate-test"
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^F:\QUIN PROGRAMMING LANGUAGE V2\BUILD\_DEPS\IMGUI-SUBBUILD\CMAKEFILES\79BC1E84500F31195FE6BA0ED436512E\IMGUI-POPULATE-COMPLETE.RULE
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -E make_directory "F:/Quin Programming Language v2/build/_deps/imgui-subbuild/CMakeFiles/Debug"
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E touch "F:/Quin Programming Language v2/build/_deps/imgui-subbuild/CMakeFiles/Debug/imgui-populate-complete"
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E touch "F:/Quin Programming Language v2/build/_deps/imgui-subbuild/imgui-populate-prefix/src/imgui-populate-stamp/Debug/imgui-populate-done"
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^F:\QUIN PROGRAMMING LANGUAGE V2\BUILD\_DEPS\IMGUI-SUBBUILD\CMAKEFILES\5BEE98B48231830D43FDE48FD8676462\IMGUI-POPULATE.RULE
+setlocal
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^F:\QUIN PROGRAMMING LANGUAGE V2\BUILD\_DEPS\IMGUI-SUBBUILD\CMAKELISTS.TXT
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" "-SF:/Quin Programming Language v2/build/_deps/imgui-subbuild" "-BF:/Quin Programming Language v2/build/_deps/imgui-subbuild" --check-stamp-file "F:/Quin Programming Language v2/build/_deps/imgui-subbuild/CMakeFiles/generate.stamp"
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

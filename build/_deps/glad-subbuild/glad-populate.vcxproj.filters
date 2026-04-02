@@ -1,0 +1,44 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="18.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <CustomBuild Include="F:\Quin Programming Language v2\build\_deps\glad-subbuild\CMakeFiles\deaccc26dbc32f34be8a6851f784c8b7\glad-populate-mkdir.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="F:\Quin Programming Language v2\build\_deps\glad-subbuild\CMakeFiles\deaccc26dbc32f34be8a6851f784c8b7\glad-populate-download.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="F:\Quin Programming Language v2\build\_deps\glad-subbuild\CMakeFiles\deaccc26dbc32f34be8a6851f784c8b7\glad-populate-update.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="F:\Quin Programming Language v2\build\_deps\glad-subbuild\CMakeFiles\deaccc26dbc32f34be8a6851f784c8b7\glad-populate-patch.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="F:\Quin Programming Language v2\build\_deps\glad-subbuild\CMakeFiles\deaccc26dbc32f34be8a6851f784c8b7\glad-populate-configure.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="F:\Quin Programming Language v2\build\_deps\glad-subbuild\CMakeFiles\deaccc26dbc32f34be8a6851f784c8b7\glad-populate-build.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="F:\Quin Programming Language v2\build\_deps\glad-subbuild\CMakeFiles\deaccc26dbc32f34be8a6851f784c8b7\glad-populate-install.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="F:\Quin Programming Language v2\build\_deps\glad-subbuild\CMakeFiles\deaccc26dbc32f34be8a6851f784c8b7\glad-populate-test.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="F:\Quin Programming Language v2\build\_deps\glad-subbuild\CMakeFiles\9ed11f3de95f1ad2a8a4bcaf7767d080\glad-populate-complete.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="F:\Quin Programming Language v2\build\_deps\glad-subbuild\CMakeFiles\e79475eef9dfc914842a0bc5003a1526\glad-populate.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="F:\Quin Programming Language v2\build\_deps\glad-subbuild\CMakeLists.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="F:\Quin Programming Language v2\build\_deps\glad-subbuild\CMakeFiles\glad-populate" />
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="CMake Rules">
+      <UniqueIdentifier>{C7477E2B-8868-31E4-8FC3-7CFFFB03F0A3}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

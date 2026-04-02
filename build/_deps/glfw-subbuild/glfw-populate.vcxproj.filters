@@ -1,0 +1,44 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="18.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <CustomBuild Include="F:\Quin Programming Language v2\build\_deps\glfw-subbuild\CMakeFiles\a4626b0ef1731b2d2b615c4454165937\glfw-populate-mkdir.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="F:\Quin Programming Language v2\build\_deps\glfw-subbuild\CMakeFiles\a4626b0ef1731b2d2b615c4454165937\glfw-populate-download.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="F:\Quin Programming Language v2\build\_deps\glfw-subbuild\CMakeFiles\a4626b0ef1731b2d2b615c4454165937\glfw-populate-update.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="F:\Quin Programming Language v2\build\_deps\glfw-subbuild\CMakeFiles\a4626b0ef1731b2d2b615c4454165937\glfw-populate-patch.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="F:\Quin Programming Language v2\build\_deps\glfw-subbuild\CMakeFiles\a4626b0ef1731b2d2b615c4454165937\glfw-populate-configure.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="F:\Quin Programming Language v2\build\_deps\glfw-subbuild\CMakeFiles\a4626b0ef1731b2d2b615c4454165937\glfw-populate-build.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="F:\Quin Programming Language v2\build\_deps\glfw-subbuild\CMakeFiles\a4626b0ef1731b2d2b615c4454165937\glfw-populate-install.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="F:\Quin Programming Language v2\build\_deps\glfw-subbuild\CMakeFiles\a4626b0ef1731b2d2b615c4454165937\glfw-populate-test.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="F:\Quin Programming Language v2\build\_deps\glfw-subbuild\CMakeFiles\4d7916fe5e7b3845d47dfd52eaf4b629\glfw-populate-complete.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="F:\Quin Programming Language v2\build\_deps\glfw-subbuild\CMakeFiles\c62cbf06de6470f7fe18646790047d6a\glfw-populate.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="F:\Quin Programming Language v2\build\_deps\glfw-subbuild\CMakeLists.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="F:\Quin Programming Language v2\build\_deps\glfw-subbuild\CMakeFiles\glfw-populate" />
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="CMake Rules">
+      <UniqueIdentifier>{2DB7DF9B-7EF1-34E0-AE97-AE917AC005B0}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

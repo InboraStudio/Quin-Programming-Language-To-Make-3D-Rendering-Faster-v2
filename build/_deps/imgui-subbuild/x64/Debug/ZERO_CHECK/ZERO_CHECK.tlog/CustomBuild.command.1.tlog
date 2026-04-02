@@ -1,0 +1,10 @@
+^F:\QUIN PROGRAMMING LANGUAGE V2\BUILD\_DEPS\IMGUI-SUBBUILD\CMAKEFILES\5BEE98B48231830D43FDE48FD8676462\GENERATE.STAMP.RULE
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" "-SF:/Quin Programming Language v2/build/_deps/imgui-subbuild" "-BF:/Quin Programming Language v2/build/_deps/imgui-subbuild" --check-stamp-list CMakeFiles/generate.stamp.list --vs-solution-file "F:/Quin Programming Language v2/build/_deps/imgui-subbuild/imgui-populate.slnx"
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

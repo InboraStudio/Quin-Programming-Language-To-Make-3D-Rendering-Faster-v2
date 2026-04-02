@@ -1,0 +1,46 @@
+{
+	"sources" : 
+	[
+		{
+			"file" : "F:/Quin Programming Language v2/build/_deps/glad-subbuild/CMakeFiles/glad-populate"
+		},
+		{
+			"file" : "F:/Quin Programming Language v2/build/_deps/glad-subbuild/CMakeFiles/e79475eef9dfc914842a0bc5003a1526/glad-populate.rule"
+		},
+		{
+			"file" : "F:/Quin Programming Language v2/build/_deps/glad-subbuild/CMakeFiles/9ed11f3de95f1ad2a8a4bcaf7767d080/glad-populate-complete.rule"
+		},
+		{
+			"file" : "F:/Quin Programming Language v2/build/_deps/glad-subbuild/CMakeFiles/deaccc26dbc32f34be8a6851f784c8b7/glad-populate-build.rule"
+		},
+		{
+			"file" : "F:/Quin Programming Language v2/build/_deps/glad-subbuild/CMakeFiles/deaccc26dbc32f34be8a6851f784c8b7/glad-populate-configure.rule"
+		},
+		{
+			"file" : "F:/Quin Programming Language v2/build/_deps/glad-subbuild/CMakeFiles/deaccc26dbc32f34be8a6851f784c8b7/glad-populate-download.rule"
+		},
+		{
+			"file" : "F:/Quin Programming Language v2/build/_deps/glad-subbuild/CMakeFiles/deaccc26dbc32f34be8a6851f784c8b7/glad-populate-install.rule"
+		},
+		{
+			"file" : "F:/Quin Programming Language v2/build/_deps/glad-subbuild/CMakeFiles/deaccc26dbc32f34be8a6851f784c8b7/glad-populate-mkdir.rule"
+		},
+		{
+			"file" : "F:/Quin Programming Language v2/build/_deps/glad-subbuild/CMakeFiles/deaccc26dbc32f34be8a6851f784c8b7/glad-populate-patch.rule"
+		},
+		{
+			"file" : "F:/Quin Programming Language v2/build/_deps/glad-subbuild/CMakeFiles/deaccc26dbc32f34be8a6851f784c8b7/glad-populate-test.rule"
+		},
+		{
+			"file" : "F:/Quin Programming Language v2/build/_deps/glad-subbuild/CMakeFiles/deaccc26dbc32f34be8a6851f784c8b7/glad-populate-update.rule"
+		}
+	],
+	"target" : 
+	{
+		"labels" : 
+		[
+			"glad-populate"
+		],
+		"name" : "glad-populate"
+	}
+}
