@@ -58,5 +58,8 @@ cmake --build build --config Release
 .\build\Release\quin_renderer.exe
 ```
 
+By Dr chamyoung
+Readme Generate By Gemini 3 Pro
+
 ## License
 Proprietary Engine Architecture developed by inbora studio.
